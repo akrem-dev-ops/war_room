@@ -1,0 +1,19 @@
+# Core dependencies
+pygame>=2.1.0
+aiohttp>=3.8.0
+fpdf2>=2.7.0
+beautifulsoup4>=4.10.0
+Pillow>=9.0.0
+requests>=2.27.0
+
+# Search & OSINT modules
+googlesearch-python>=1.2.0
+holehe>=1.62.0
+phonenumbers>=8.12.0
+pycountry>=22.0.0
+
+# Browser automation
+playwright>=1.40.0
+
+# Optional face search (uncomment if needed)
+# search4faces>=0.1.0
